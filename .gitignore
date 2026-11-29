@@ -1,0 +1,7 @@
+.pio/
+.vscode/
+build/
+*.log
+include/secrets.h
+__pycache__/
+
